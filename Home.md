@@ -10,4 +10,4 @@ Bi weekly time sheet download: https://blackboard.siena.edu/bbcswebdav/pid-93310
 
 Ticket to ride rules: https://cdn1.daysofwonder.com/tickettoride/en/img/tt-mc5_uk_rules_2015.pdf
 
-Ticket to ride UML (DRAFT): http://imgur.com/TJVB6c7
+Ticket to ride UML (DRAFT): https://github.com/kingcanova/Ticket-To-Ride/blob/master/Ticket%20to%20ride%20UML/Ticket%20to%20Ride%20-%20UML.pdf
